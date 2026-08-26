@@ -1,0 +1,6 @@
+{
+  "name": "TaskFlow",
+  "description": "Productive Todo List app with email reminders, local notifications, subtasks, priority filters, custom labels, and cross-platform cloud sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
